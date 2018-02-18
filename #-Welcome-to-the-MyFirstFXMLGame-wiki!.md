@@ -1,5 +1,3 @@
-# Welcome to the MyFirstFXMLGame wiki!
-
 Denne Wiki beskriver vejen til mit første Java-spil baseret på biblioteket FXGL.
 
 ### Hvad er FXGL?
